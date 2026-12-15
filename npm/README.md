@@ -146,7 +146,20 @@ async function makeRequest() {
       1.615385,
       1.619048
     ],
-    "golden_ratio_approximation": 1.619048
+    "golden_ratio_approximation": 1.619048,
+    "sequence_exact": [
+      "0",
+      "1",
+      "1",
+      "2",
+      "3",
+      "5",
+      "8",
+      "13",
+      "21",
+      "34"
+    ],
+    "sum_exact": "88"
   }
 }
 ```

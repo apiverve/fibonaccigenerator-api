@@ -33,6 +33,8 @@ declare module '@apiverve/fibonaccigenerator' {
       sum:                      number | null;
       ratios:                   (number | null)[];
       goldenRatioApproximation: number | null;
+      sequenceExact:            (null | string)[];
+      sumExact:                 null | string;
   }
 
   export default class fibonaccigeneratorWrapper {
