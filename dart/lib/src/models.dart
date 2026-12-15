@@ -64,6 +64,8 @@ class FibonaccigeneratorData {
   num? sum;
   List<num>? ratios;
   num? goldenRatioApproximation;
+  List<String>? sequenceExact;
+  String? sumExact;
 
   FibonaccigeneratorData({
     this.sequence,
@@ -74,6 +76,8 @@ class FibonaccigeneratorData {
     this.sum,
     this.ratios,
     this.goldenRatioApproximation,
+    this.sequenceExact,
+    this.sumExact,
   });
 
   factory FibonaccigeneratorData.fromJson(Map<String, dynamic> json) => FibonaccigeneratorData(
@@ -85,6 +89,8 @@ class FibonaccigeneratorData {
       sum: json['sum'],
       ratios: (json['ratios'] as List?)?.cast<num>(),
       goldenRatioApproximation: json['golden_ratio_approximation'],
+      sequenceExact: (json['sequence_exact'] as List?)?.cast<String>(),
+      sumExact: json['sum_exact'],
     );
 }
 
