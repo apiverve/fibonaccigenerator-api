@@ -55,6 +55,12 @@ namespace APIVerve.API.FibonacciGenerator
 
         [JsonProperty("golden_ratio_approximation")]
         public double? GoldenRatioApproximation { get; set; }
+
+        [JsonProperty("sequence_exact")]
+        public long?[] SequenceExact { get; set; }
+
+        [JsonProperty("sum_exact")]
+        public long? SumExact { get; set; }
     }
 
     public partial class Premium
